@@ -1,4 +1,3 @@
-"""Streamlit app: predict whether an Amazon device review is Negative, Neutral or Positive."""
 import json
 from pathlib import Path
 
