@@ -1,16 +1,8 @@
-"""Text cleaning shared by train.py, the notebook and the Streamlit app.
-
-Keeping this in one file matters: the app has to clean new reviews in exactly
-the same way the training data was cleaned, otherwise the saved vectorizer
-sees words it was never trained on.
-"""
 import re
 
 from nltk.stem import PorterStemmer
 from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 
-# Negation words flip the meaning of a review ("not good"), so they are kept
-# even though they appear in standard stop word lists.
 NEGATIONS = {"no", "not", "nor", "never", "none", "nothing", "neither",
              "cannot", "nobody", "without"}
 STOP_WORDS = set(ENGLISH_STOP_WORDS) - NEGATIONS
