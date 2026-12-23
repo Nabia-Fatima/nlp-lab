@@ -8,7 +8,7 @@ import streamlit as st
 
 from text_utils import clean_text
 
-MODELS = Path(__file__).parent / "models"
+MODELS = Path(__file__).parent
 COLORS = {"Negative": "#E45756", "Neutral": "#F2B134", "Positive": "#54A24B"}
 EMOJI = {"Negative": "👎", "Neutral": "😐", "Positive": "👍"}
 EXAMPLES = {
